@@ -46,10 +46,6 @@ Response:
 { "ok": true, "question": "...", "sql": "SELECT ... LIMIT 5", "rowCount": 3, "rows": [ ... ], "answer": "..." }
 ```
 
-## Development
-
-[`generate_workflow.py`](generate_workflow.py) builds the JSON; `python test_workflow.py` runs 10 tests: structure, no secrets, and the guard against writes, stacked statements, data-modifying CTEs, `pg_sleep`, comment tricks and over-large limits (executed in Node.js).
-
 ## Costs and limits
 
 - Two Gemini 2.5 Flash calls per question (a fraction of a cent).
