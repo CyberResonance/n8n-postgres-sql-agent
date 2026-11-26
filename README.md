@@ -55,7 +55,7 @@ Response:
 
 ## Status
 
-Verified on 2026-10-27 on a self-hosted n8n with real Gemini calls and a sample two-table schema (the database nodes used sample data, as no Postgres server was attached): the generated SQL was a correct join with a 90-day filter, it passed the guard, and the answer matched the rows; 10 local tests passing.
+Verified on 2026-10-27 on a self-hosted n8n with real Gemini calls and a sample two-table schema (the database nodes used sample data, as no Postgres server was attached): the generated SQL was a correct join with a 90-day filter, it passed the guard, and the answer matched the rows.
 
 ## License
 
